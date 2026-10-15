@@ -31,5 +31,6 @@
 
 내장 라이브러리 (LibADPlus, OMSDK_Cjnet) · SPM 개별 배포 시작
 어댑터 버전 `3.0.0.0`
+APSSPSDK `3.4.0` 이상
 
 2026-08-31
