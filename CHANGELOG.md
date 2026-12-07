@@ -12,7 +12,7 @@
 | 항목 | 요구 버전 |
 |---|---|
 | **APSSPSDK (코어)** | `3.4.0` 이상 |
-| **iOS Deployment Target** | **`13.0` 이상** |
+| **iOS Deployment Target** | **`15.0` 이상** |
 | Swift Tools | `5.9` 이상 |
 | 네트워크 SDK | 내장 (LibADPlus, OMSDK_Cjnet) |
 
@@ -20,12 +20,20 @@
 
 ```swift
 .package(url: "https://github.com/IGAWorksDev/ap-APSSPSDK-APSSPMediationMezzoAdapter-SPM.git",
-         exact: "3000000.0.0")
+         exact: "3000000.0.2")
 ```
 
 > `Other Linker Flags` 에 **`-ObjC`** 추가 필수. 미설정 시 어댑터가 런타임에 인식되지 않습니다.
 
 ---
+
+## 3000000.0.2
+
+내장 라이브러리 (LibADPlus, OMSDK_Cjnet) · SPM 개별 배포 시작
+최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
+APSSPSDK `3.4.0` 이상
+
+2026-12-07
 
 ## 3000000.0.0
 
